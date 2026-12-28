@@ -25,7 +25,7 @@ This project explores transformer-based architectures for FPAD using Vision Tran
 - Explore model performance under few-shot and one-shot configurations.
 - Evaluate classification performance using biometric security metrics.
 - Analyze the strengths and limitations of transformer-based approaches.
-
+  
 ## Models
 
 - Vision Transformer (ViT)
